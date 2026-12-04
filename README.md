@@ -85,7 +85,7 @@ El programa presenta los siguientes resultados:
 
 1. Estado inicial del formulario:
 
-<img width="1172" height="1040" alt="image" src="https://github.com/user-attachments/assets/33e45061-70fe-454e-9a89-d6d6e6342ca8" />
+<img width="1152" height="1012" alt="image" src="https://github.com/user-attachments/assets/aff574da-9658-4b2d-bf5f-c1078794628a" />
 
 
 2. Cálculo realizado:
