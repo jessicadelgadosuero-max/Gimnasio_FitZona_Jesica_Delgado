@@ -94,7 +94,7 @@ En esta captura se muestra un ejemplo de inscripción con el plan Estándar, los
 
 El programa calcula un subtotal de RD$2,600.00, un descuento de RD$130.00 y un total a pagar de RD$2,470.00.
 
-
+<img width="1145" height="1020" alt="image" src="https://github.com/user-attachments/assets/5711c483-32a8-41ac-bf01-db8aab988bb5" />
 
 
 
@@ -103,6 +103,7 @@ El programa calcula un subtotal de RD$2,600.00, un descuento de RD$130.00 y un t
 En esta captura se muestra un mensaje de advertencia cuando se intenta realizar un cálculo sin completar el nombre del cliente.
 
 
+<img width="1157" height="1037" alt="image" src="https://github.com/user-attachments/assets/b7570e66-c59b-4320-8aff-fe737c4ea718" />
 
 
 
